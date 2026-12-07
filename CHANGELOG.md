@@ -7,6 +7,14 @@ This log was reconstructed from the Git history through commit `841dbc3` on
 2026-08-12. Merge-only commits are omitted when the underlying feature or fix
 commit is listed separately.
 
+## 2026-12-07
+
+### Added
+
+- Admins can copy a closed instance into a new draft from General Configuration.
+  The copy includes submission types, guidance, acceptance types, active pages,
+  fields, and email templates. Applications and reviews stay in the original instance.
+
 ## 2026-11-24
 
 ### Added
