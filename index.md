@@ -19,6 +19,8 @@ commit is listed separately.
   and submission notes. Follow-up types can also use answers from the linked
   previous submission. The email template editor updates its list of unique
   tags as admins select submission types or change the Round 2 audience.
+- The Field Name dropdown shows up to 75 characters of the page title, when
+  available, followed by up to 150 characters of the submission or review heading.
 - Email previews and messages display a divider between individual responses
   when a merge field contains multiple submission or review answers.
 - Added a database migration for per-type mappings and a PostgreSQL import
