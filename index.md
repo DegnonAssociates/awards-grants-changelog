@@ -26,6 +26,9 @@ commit is listed separately.
 - The submission type editor now displays saved email tags that use numeric
   question IDs, including the three YIA review tags. Missing or ambiguous
   fields remain visible so admins can select the intended question.
+- Review feedback in applicant emails now comes from the questions mapped on
+  the submission type. Unmapped review tags render blank. The built-in
+  `{{submissionNotes}}` tag still uses the saved submission note.
 
 ## 2026-12-07
 
