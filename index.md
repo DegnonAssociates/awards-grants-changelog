@@ -29,6 +29,8 @@ commit is listed separately.
 - Review feedback in applicant emails now comes from the questions mapped on
   the submission type. Unmapped review tags render blank. The built-in
   `{{submissionNotes}}` tag still uses the saved submission note.
+- Round 2 invitation emails now include first-round feedback mapped on the
+  destination submission type, even before an applicant starts a full proposal.
 
 ## 2026-12-07
 
