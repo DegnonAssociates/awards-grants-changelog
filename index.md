@@ -21,6 +21,12 @@ commit is listed separately.
 - Added a database migration for per-type mappings and a PostgreSQL import
   script for the four existing feedback tags on instance 4, submission type 57.
 
+### Fixed
+
+- The submission type editor now displays saved email tags that use numeric
+  question IDs, including the three YIA review tags. Missing or ambiguous
+  fields remain visible so admins can select the intended question.
+
 ## 2026-12-07
 
 ### Added
