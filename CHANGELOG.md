@@ -7,6 +7,16 @@ This log was reconstructed from the Git history through commit `841dbc3` on
 2026-08-12. Merge-only commits are omitted when the underlying feature or fix
 commit is listed separately.
 
+## 2026-12-08
+
+### Added
+
+- Admins can define email merge tags for submission answers, review answers,
+  and submission notes. Follow-up types can also use answers from the linked
+  previous submission. The email template editor lists the available tags.
+- Added a database migration for per-type mappings and a PostgreSQL import
+  script for the four existing feedback tags on instance 4, submission type 57.
+
 ## 2026-12-07
 
 ### Added
