@@ -30,6 +30,8 @@ commit is listed separately.
   `{{submissionNotes}}` tag still uses the saved submission note.
 - Round 2 invitation emails now include first-round feedback mapped on the
   destination submission type, even before an applicant starts a full proposal.
+- The merge field selector and email template editor exclude inactive questions,
+  headings, and file uploads from both current and previous submission types.
 
 ## 2026-12-07
 
