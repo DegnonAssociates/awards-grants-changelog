@@ -17,7 +17,10 @@ commit is listed separately.
 
 - Admins can define email merge tags for submission answers, review answers,
   and submission notes. Follow-up types can also use answers from the linked
-  previous submission. The email template editor lists the available tags.
+  previous submission. The email template editor updates its list of unique
+  tags as admins select submission types or change the Round 2 audience.
+- Email previews and messages display a divider between individual responses
+  when a merge field contains multiple submission or review answers.
 - Added a database migration for per-type mappings and a PostgreSQL import
   script for the four existing feedback tags on instance 4, submission type 57.
 
