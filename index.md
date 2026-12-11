@@ -11,6 +11,14 @@ This log was reconstructed from the Git history through commit `841dbc3` on
 2026-08-12. Merge-only commits are omitted when the underlying feature or fix
 commit is listed separately.
 
+## 2026-12-11
+
+### Fixed
+
+- Show distinct heading styles in guidance previews and on published guidelines
+  pages. Label the editor's formatting dropdown **Text style** and show the
+  selected format alongside the label.
+
 ## 2026-12-08
 
 ### Added
