@@ -18,6 +18,8 @@ commit is listed separately.
 - Show distinct heading styles in guidance previews and on published guidelines
   pages. Label the editor's formatting dropdown **Text style** and show the
   selected format alongside the label.
+- Preserve blank lines between paragraphs in guidance previews and on published
+  guidelines pages.
 
 ## 2026-12-08
 
