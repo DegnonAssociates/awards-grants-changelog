@@ -7,6 +7,15 @@ This log was reconstructed from the Git history through commit `841dbc3` on
 2026-08-12. Merge-only commits are omitted when the underlying feature or fix
 commit is listed separately.
 
+## 2026-12-15
+
+### Added
+
+- Submission author email templates can use `{{residencyProgramDirectorEmail}}`
+  in CC or BCC. Review & Send shows each applicant and their copy recipients.
+  Missing, ambiguous or invalid director addresses block the batch and identify
+  the submissions to correct. Test emails go only to the test inbox.
+
 ## 2026-12-11
 
 ### Fixed
