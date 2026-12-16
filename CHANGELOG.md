@@ -7,6 +7,19 @@ This log was reconstructed from the Git history through commit `841dbc3` on
 2026-08-12. Merge-only commits are omitted when the underlying feature or fix
 commit is listed separately.
 
+## 2026-12-16
+
+### Added
+
+- Admins can insert images in new, existing and default email templates,
+  choose their display width and alignment, and add alternative text.
+
+### Fixed
+
+- Email merge fields copy as plain text. Saving and rendering email templates
+  removes unintended code formatting from merge fields while preserving
+  emphasis and other formatting.
+
 ## 2026-12-15
 
 ### Added
